@@ -32,6 +32,7 @@ Experiments on synthetic and real-world data demonstrate that our method outperf
 
 📁 [Real-world data+](https://drive.google.com/drive/folders/1RbSQoDIuygaC_tRaqMGOTYMZop8xvgE8?usp=sharing)
 
+## ⚙️ Environment Setup
 To set up the environment:
 
 ```bash
