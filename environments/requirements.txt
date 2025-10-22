@@ -1,0 +1,10 @@
+scipy
+numpy
+matplotlib
+opencv-python
+tensorboard
+tensorboardX
+termcolor
+torch
+pyyaml
+tqdm

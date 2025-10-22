@@ -1,0 +1,14 @@
+
+./output
+*.endpointdlp
+*.identifier
+*.log
+*.CR3
+*.PNG
+*.JPG
+*.DNG
+*.ARW
+*.exr
+*.pyc
+*.npz
+events*
