@@ -1,58 +1,18 @@
-# Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating
-This is the project page for our ICCV 2025 paper: "Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating" by Lilika Makabe, Hiroaki Santo, Fumio Okura, Michael S. Brown, and Yasuyuki Matsushita
+<h2 align="center">Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating</h2>
+<h4 align="center">
+    <a href="https://lilika-makabe.github.io/"><strong>Lilika Makabe</strong>
+    ·
+    <a href="https://sites.google.com/view/hiroaki-santo/"><strong>Hiroaki Santo</strong></a>
+    ·
+    <a href="http://cvl.ist.osaka-u.ac.jp/user/okura/"><strong>Fumio Okura</strong></a>
+    ·
+    <a href="http://www.cse.yorku.ca/~mbrown/"><strong>Michael S. Brown</strong></a>
+    ·
+    <a href="http://www-infobiz.ist.osaka-u.ac.jp/en/member/matsushita/"><strong>Yasuyuki Matsushita</strong></a>
+</h3>
+This is the project page for our ICCV 2025 paper:  
+“Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating”
 
-
-*Abstract* - This paper introduces a practical and accurate calibration method for camera spectral sensitivity using a diffraction grating. Accurate calibration of camera spectral sensitivity is crucial for various computer vision tasks, including color correction, illumination estimation, and material analysis. Unlike existing approaches that require specialized narrow-band filters or reference targets with known spectral reflectances, our method only requires an uncalibrated diffraction grating sheet, readily available off-the-shelf. By capturing images of the direct illumination and its diffracted pattern through the grating sheet, our method estimates both the camera spectral sensitivity and the diffraction grating parameters in a closed-form manner. Experiments on synthetic and real-world data demonstrate that our method outperforms conventional reference target-based methods, underscoring its effectiveness and practicality.
-
-[[paper]](https://drive.google.com/file/d/1ceDNvFaELLHSDIt18M_tCZoKuJcKm4CV/view)
-[[supp]](https://drive.google.com/file/d/1yM8o_mpmwZ0cqikYijbsh-e3xWdt_d_a/view)
-
-
-
-# Environment 
-We have checked the code under Python3.12.3.
-You can install the dependencies as
-```
-python -m venv venvs/camspec_grating
-source venvs/camspec_grating/bin/activate
-pip install -r environments/requirements.txt
-export OPENCV_IO_ENABLE_OPENEXR=1
-```
-
-# Run and Eval on Our Dataset
-You can download the real-world data and opensource camera spectral sensitivity dataset here.
-Huge thanks to the prior work ~{link} ~{link} for the dataset!
-After downloading the data, your data structure should be
-```
-repo_root
-|- src
-|- environments
-|- data
-    |- real (contains realworld data, from the link)
-    |- cam_calib (contains GT from our data)
-    |- camspec_dataset (contains the camera spectral dataset, from the link)
-```
-After installing the dependincies, you can estimate the sensitivity as 
-```
-PYTHONPATH=./ bash src/run_ours_real.sh
-```
-this will output the estimation of all the real-world data as in paper.
-
-# ToDo
-/checkmark Realse the code
-/checkmark Release the data
-/checkmark Minor Refactor
-/checkmark Add Dockerfile for environment
-
-
-
-# Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating
-
-This is the project page for our **ICCV 2025** paper:  
-**“Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating”**  
-by *Lilika Makabe, Hiroaki Santo, Fumio Okura, Michael S. Brown, and Yasuyuki Matsushita*
-
----
 
 ## 📝 Abstract
 This paper introduces a practical and accurate calibration method for camera spectral sensitivity using a diffraction grating. Accurate calibration of camera spectral sensitivity is crucial for various computer vision tasks, including color correction, illumination estimation, and material analysis.
