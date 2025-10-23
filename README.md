@@ -86,15 +86,13 @@ This will output the estimation results for all real-world data as shown in the 
 ## Citation
 ```
 @inproceedings{makabe2025iccv,
-title = {Spectral sensitivity estimation with an uncalibrated diffraction grating},
+title = {{Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating}},
 author = {Lilika Makabe and Hiroaki Santo and Fumio Okura and Michael S. Brown and Yasuyuki Matsushita},
 url = {https://arxiv.org/abs/2508.00330},
 year = {2025},
 date = {2025-10-19},
 urldate = {2025-10-19},
 booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-keywords = {F_Okura, Y_Matsushita},
 pubstate = {forthcoming},
-tppubtype = {inproceedings}
 }
 ```
