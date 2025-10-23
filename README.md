@@ -1,6 +1,6 @@
 <h2 align="center">Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating</h2>
 <h4 align="center">
-    <a href="https://lilika-makabe.github.io/"><strong>Lilika Makabe</strong>
+    <a href="https://lilika-makabe.github.io/"><strong>Lilika Makabe</strong></a>
     ·
     <a href="https://sites.google.com/view/hiroaki-santo/"><strong>Hiroaki Santo</strong></a>
     ·
@@ -10,9 +10,10 @@
     ·
     <a href="http://www-infobiz.ist.osaka-u.ac.jp/en/member/matsushita/"><strong>Yasuyuki Matsushita</strong></a>
 </h3>
-This is the project page for our ICCV 2025 paper:  
+This is the official code page for our ICCV 2025 paper:  
 “Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating”
 
+### [Project Page](https://lilika-makabe.github.io/camera-sensitivity-estimation-with-grating-site/) | 📄 [Paper](https://arxiv.org/html/2508.00330v1) | 📁 [Real-world data+](https://drive.google.com/drive/folders/1RbSQoDIuygaC_tRaqMGOTYMZop8xvgE8?usp=sharing)
 
 ## 📝 Abstract
 This paper introduces a practical and accurate calibration method for camera spectral sensitivity using a diffraction grating. Accurate calibration of camera spectral sensitivity is crucial for various computer vision tasks, including color correction, illumination estimation, and material analysis.
@@ -25,12 +26,8 @@ By capturing images of the direct illumination and its diffracted pattern throug
 - The diffraction grating parameters  
 
 in a **closed-form** manner.
-
 Experiments on synthetic and real-world data demonstrate that our method outperforms conventional reference target-based methods, underscoring its effectiveness and practicality.
 
-📄 [Paper](https://arxiv.org/html/2508.00330v1)
-
-📁 [Real-world data+](https://drive.google.com/drive/folders/1RbSQoDIuygaC_tRaqMGOTYMZop8xvgE8?usp=sharing)
 
 ## ⚙️ Environment Setup
 To set up the environment:
